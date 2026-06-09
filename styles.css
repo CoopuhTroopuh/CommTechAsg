@@ -1,0 +1,197 @@
+html, body {
+    height: 100%
+}
+
+
+body {
+background-image: url('space-bg2.jpg');
+background-repeat: repeat-y;
+background-size: 100%;
+flex-direction: column;
+}
+
+.nav-title {
+
+}
+
+.topnav {
+    position: relative;
+    background-color: rgb(2, 6, 59);
+    overflow: hidden;
+}
+
+.topnav a {
+    float: left;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.topnav p {
+    float: left;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+}
+
+.topnav-centered p {
+    float: none;
+    position: absolute;
+    top: 6%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.topnav a:hover {
+    background-color: #ddd;
+    color: black;
+}
+
+.topnav a.active {
+    background-color: rgb(189, 45, 202);
+    color: white;
+}
+
+.topnav-centered a {
+    float: none;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.topnav-right {
+    float: right;
+}
+
+@media screen and (max-width: 600px) {
+  .topnav a, .topnav-right {
+
+    float: none;
+    display: block;
+  }
+
+  .topnav-centered p {
+    position: relative;
+    top: 0;
+    left: 0;
+    transform: none;
+  }
+
+  body {
+    background-repeat: repeat-y;
+  }
+}
+
+.img {
+    width: 30%;
+}
+
+.content {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    padding-top: 2%;
+    color: white;
+    font-size: 20px;
+    padding-bottom: 5%;
+}
+
+
+footer {
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    background-color: rgb(2, 6, 59);
+    position: absolute;
+     left: 0;
+    bottom: 0;
+    width: 100%;
+}
+
+.pagecontainer {
+    min-height: 100%;
+    position: relative;
+}
+
+
+table {
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+td, th {
+    text-align: center;
+    font-size: 24px;
+}
+
+h1 {
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+}
+
+h2 {
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+}
+
+.menuimg {
+    width: 100%;
+}
+
+form {
+
+}
+
+
+label {
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+}
+
+.formcontainer {
+            padding: 30px;
+            border: 2px solid #ccc;
+            background-color: rgb(2, 6, 59);
+            width: 50%;
+            margin-left: 23%;
+            margin-bottom: 10%;
+            margin-top: 10%;
+        }
+
+.input {
+    outline: none;
+    padding: 5px;
+    width: 97%;
+}
+
+.numnum {
+    padding: 5px;
+    outline: none;
+}
+
+.submit {
+    outline: none;
+    padding: 5px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-left: 45%;
+}

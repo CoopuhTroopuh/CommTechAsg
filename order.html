@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>Galactic Café</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="topnav">
+        <div class="topnav-centered">
+            <p class="nav-title">Galactic Café</p>
+        </div>
+
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+
+        <div class="topnav-right">
+            <a href="order.html">Order Online</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+    </div>
+<div class="pagecontainer">
+    
+    <div class="formcontainer">
+
+        <h1>Order Form</h1>
+        <form action="/submitted.html">
+        <b><label for="name">Name:</label></b>
+        <br>
+        <input type="text" id="name" name="name" class="input">
+        <br>
+        <br>
+        <br>
+        <b><label for="email">Email:</label></b>
+        <br>
+        <input type="email" id="email" name="email" class="input">
+        <br>
+        <br>
+        <br>
+        <b><label for="msg">Special Notes:</label></b>
+        <br>
+        <input type="text" id="msg" name="msg" class="input">
+        <br>
+        <br>
+        <br>
+        <b><label for="mealtype">Meal Type:</label></b>
+        <br>
+        <br>
+        <input type="radio" id="Combo" name="mealtype" value="Combo" checked />
+                <label for="Combo">Combo</label>
+
+                <input type="radio" id="Individual" name="mealtype" value="Individual" />
+                <label for="Individual">Individual</label>
+
+                <input type="radio" id="Vegetarian" name="mealtype" value="Vegetarian" />
+                <label for="Vegetarian">Vegetarian</label>
+        <br>
+        <br>
+        <br>
+        <b><label for="food">Choose what you'd like to order:</label></b>
+        <br>
+        <br>
+        <input type="checkbox" id="food" name="food1" value="Moon Cheese Pizza">
+            <label for="food1">Moon Cheese Pizza</label>
+            <br>
+            <input type="checkbox" id="food2" name="food2" value="Astro Burger">
+            <label for="food2">Astro Burger</label>
+            <br>
+            <input type="checkbox" id="food3" name="food3" value="Galaxy Fries">
+            <label for="food3">Galaxy Fries</label>
+            <br>
+            <input type="checkbox" id="food4" name="food4" value="Planetary Pasta">
+            <label for="food4">Planetary Pasta</label>
+            <br>
+            <br>
+            <br>
+            <b><label for="extras">Extras:</label></b>
+            <br>
+            <br>
+            <label for="soda">Moon Mist Soda:</label> <input type="number" id="extras" name="soda" min="1" max="100" class="numnum">
+            <br>
+            <label for="sauce">Astro Sauce:</label> <input type="number" id="extras" name="sauce" min="1" max="100" class="numnum">
+            <br>
+            <label for="gravy">Galaxy Gravy:</label> <input type="number" id="extras" name="gravy" min="1" max="100" class="numnum">
+            <br>
+            <label for="tots">Star Tots:</label> <input type="number" id="extras" name="tots" min="1" max="100" class="numnum">
+            <br>
+            <br>
+            <br>
+            <b><label for="times">Pickup:</label></b>
+            <br>
+            <br>
+            <label for="times">Choose a time to pickup:</label>
+            <select name="times" id="times">
+            <option value="1">⌿☌:⌿⍾</option>
+            <option value="2">⏚☊:⍾⎍</option>
+            <option value="3">⌇⎎:☌☊</option>
+            <option value="4">⎍⍀:⟒⌇</option>
+            <option value="5">☊⎅:⟒⎎</option>
+            </select>
+            <br>
+            <br>
+            <br>
+            <input type="submit" value="Submit" class="submit">
+
+
+
+
+
+        </form>
+    </div>
+
+
+
+    <footer style="position:relative">
+    <p>Made by: Cooper Elliott<br>
+    <p>TGJ4M1</p>
+    </footer>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,15 @@
+What steps do you need to take to make a form active on the web?
+
+In order to make a form active on the web, I need to 
+
+1. make the form
+
+2. create an "endpoint" (backend server stuff)
+
+3. connect back and front end
+
+4. deploy backend
+
+5. store handling (storage)
+
+6. add security!
